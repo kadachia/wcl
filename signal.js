@@ -238,7 +238,6 @@ if (context) {
   stage.classList.add('is-ready');
   stage.querySelector('.signal-overlay').hidden = false;
   const hint = document.querySelector('#signal-hint');
-  hint.firstElementChild.textContent = '點按或移動';
-  hint.lastElementChild.textContent = 'Click or swipe';
+  hint.firstElementChild.textContent = '點按或滑動 Click or swipe';
   updateMotion();
 }
