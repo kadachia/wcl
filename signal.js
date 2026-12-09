@@ -238,7 +238,7 @@ if (context) {
   stage.classList.add('is-ready');
   stage.querySelector('.signal-overlay').hidden = false;
   const hint = document.querySelector('#signal-hint');
-  hint.firstElementChild.textContent = '移動滑鼠或在圖面橫向滑動，點一下激發波紋。';
-  hint.lastElementChild.textContent = 'Move your pointer or swipe sideways. Click or tap to send a ripple.';
+  hint.firstElementChild.textContent = '點按或移動';
+  hint.lastElementChild.textContent = 'Click or swipe';
   updateMotion();
 }
